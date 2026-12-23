@@ -40,12 +40,15 @@ This notebook contains:
 
 ![Time-frequency map, C3, right hand](figures/tfr_C3_right_hand.png)
 
-**Findings:** When the imagery window is shifted, for the right hand, C3 is more negative than C4, but they are close. Moving the window earlier roughly doubled the drop for every hand and channel. For the left hand, C4 is more negative than C3, which is consistent with the textbook. Both hemispheres drop together first, and the drop on the opposite side to the hand outlasts the other. Left-hand mu ERD was weak; the C4 map suggests a possible beta (22–27 Hz) ERD at 3–4.5 s.
+**Interpretation:** When the imagery window is shifted, for the right hand, C3 is more negative than C4, but they are close. Moving the window earlier roughly doubled the drop for every hand and channel. For the left hand, C4 is more negative than C3, which is consistent with the textbook. Both hemispheres drop together first, and the drop on the opposite side to the hand outlasts the other. Left-hand mu ERD was weak; the C4 map suggests a possible beta (22–27 Hz) ERD at 3–4.5 s.
 *Windows chosen after viewing the data; exploratory only.*
 
+## Data
+BCI Competition IV dataset 2a (Brunner et al., 2008, Graz University of Technology), loaded via MOABB (BNCI2014_001).
 
 ## How to run
 1. Create a virtual environment (venv,python 3.13)
 2. `pip install -r requirements.txt`
 3. Open the notebooks in order (01, then 02) and click Run All in each.
+
 
